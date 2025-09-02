@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Climate+Crisis&display=swap');
+
+@font-face{
+    font-family: minhafonte;
+    src: url(/fonte/aliendude.ttf);
+}
+
+
+
+
+h1{
+    font-family: minhafonte;
+   
+}
+/* ir no google fonts para importar uma fonte */
+/* colocar o link no html */
